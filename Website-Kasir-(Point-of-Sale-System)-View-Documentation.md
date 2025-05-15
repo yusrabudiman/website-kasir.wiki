@@ -61,4 +61,4 @@ Below are some screenshots of the POS Website project interface and features:
 
 ---
 
-*For more details, please refer to the main documentation or explore the application directly.* 
+*For further details, you can refer to the documentation of the website-kasir repository.* 
