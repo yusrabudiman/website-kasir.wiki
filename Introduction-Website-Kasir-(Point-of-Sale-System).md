@@ -1,80 +1,78 @@
-Website Kasir merupakan sistem Point of Sale berbasis PHP yang dilengkapi dengan manajemen inventaris, autentikasi pengguna, dan pelacakan penjualan.
+Website Kasir is a web-based cashier system developed using PHP, designed to help small and medium-sized businesses manage transactions, track inventory, and generate sales reports efficiently role admin and cashier.
 
 ---
 
-## 1. Fitur Utama
+## 1. Main Features
 
-- **Manajemen Produk & Stok**: Tambah, edit, hapus produk, dan kelola stok barang.
-- **Transaksi Penjualan (POS)**: Proses transaksi penjualan dengan pencatatan otomatis.
-- **Manajemen Pengguna**: Hak akses dan autentikasi untuk admin, kasir, dan user lain.
-- **Laporan Penjualan**: Laporan harian, bulanan, dan ekspor data (termasuk ke Excel).
-- **Audit Trail**: Pencatatan aktivitas penting untuk keamanan dan pelacakan.
-- **Pengaturan Sistem**: Konfigurasi aplikasi sesuai kebutuhan toko.
+- **Product & Stock Management**: Add, edit, delete products, and manage inventory.
+- **Sales Transactions (POS)**: Process sales transactions with automatic recording.
+- **User Management**: Access rights and authentication for admin, cashier, and other users.
+- **Sales Reports**: Daily, monthly reports, and data export (including to Excel).
+- **Audit Trail**: Logging of important activities for security and tracking.
+- **System Settings**: Configure the application according to store needs.
 
 ---
 
-## 2. Persyaratan Sistem
+## 2. System Requirements
 
-- PHP 7.4 atau lebih tinggi
-- MySQL 5.7 atau lebih tinggi
+- PHP 7.4 or higher
+- MySQL 5.7 or higher
 - Composer
 - Node.js & npm
 
 ---
 
-## 3. Cara Pemasangan
+## 3. Installation Guide
 
-### a. Clone Repository
+### a. Clone the Repository
 
 ```bash
-htdocs
 git clone https://github.com/yusrabudiman/website-kasir.git
 cd website-kasir
-
 ```
 
-### b. Instalasi Dependency PHP
+### b. Install PHP Dependencies
 
 ```bash
 composer install
 ```
 
-### c. Instalasi Dependency JavaScript
+### c. Install JavaScript Dependencies
 
 ```bash
 npm install
 ```
 
-### d. Setup Database
+### d. Set Up the Database
 
-1. Buat database baru, misal: `pos_db`
-2. Import skema database:
+1. Create a new database, e.g., `pos_db`
+2. Import the database schema:
    ```bash
    mysql -u root -p pos_db < database/schema.sql
    ```
 
-### e. Konfigurasi Lingkungan
+### e. Configure the Environment
 
-1. Salin file `.env.example` menjadi `.env`
-2. Edit `.env` dan sesuaikan kredensial database
+1. Copy the `.env.example` file to `.env`
+2. Edit the `.env` file and adjust your database credentials
 
-### f. Menjalankan Aplikasi
+### f. Run the Application
 
-- Untuk development:
+- For development:
   ```bash
   php -S localhost:8000
   ```
-- Untuk produksi: Konfigurasikan virtual host Apache/Nginx ke root project
+- For production: Configure your Apache/Nginx virtual host to the project root
 
 ---
 
-## 4. Pengembangan & Build Frontend
+## 4. Development & Frontend Build
 
-- Untuk development assets:
+- For development assets:
   ```bash
   npm run dev
   ```
-- Untuk produksi:
+- For production:
   ```bash
   npm run build
   ```
@@ -83,24 +81,27 @@ npm install
 
 ## 5. Troubleshooting
 
-- Jika ada error "Class not found":
+- If you encounter a "Class not found" error:
   ```bash
   composer dump-autoload
   ```
-- Jika ada masalah permission:
+- If you have permission issues:
   ```bash
   chmod -R 755 vendor
   ```
-- Jika ada error pada node_modules:
+- If you have issues with node_modules:
   ```bash
   rm -rf node_modules
   npm install
   ```
 
 ---
-Setelah pemasangan, Anda akan mendapatkan aplikasi kasir berbasis web yang siap digunakan untuk:
-- Mengelola produk dan stok
-- Melakukan transaksi penjualan
-- Melihat dan mengekspor laporan penjualan
-- Mengelola pengguna dan hak akses
-- Melacak aktivitas penting dalam sistem
+
+## 6. Final Product
+
+After installation, you will have a web-based POS application ready to use for:
+- Managing products and inventory
+- Processing sales transactions
+- Viewing and exporting sales reports
+- Managing users and access rights
+- Tracking important system activities 
