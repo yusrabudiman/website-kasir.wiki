@@ -27,6 +27,7 @@ Website Kasir is a web-based cashier system developed using PHP, designed to hel
 ### a. Clone the Repository
 
 ```bash
+htdocs
 git clone https://github.com/yusrabudiman/website-kasir.git
 cd website-kasir
 ```
