@@ -2,7 +2,7 @@ Website Kasir is a web-based cashier system developed using PHP, designed to hel
 
 ---
 
-## 1. Main Features
+## Main Features
 
 - **Product & Stock Management**: Add, edit, delete products, and manage inventory.
 - **Sales Transactions (POS)**: Process sales transactions with automatic recording.
@@ -13,18 +13,16 @@ Website Kasir is a web-based cashier system developed using PHP, designed to hel
 
 ---
 
-## 2. System Requirements
+## System Requirements
 
 - PHP 7.4 or higher
 - MySQL 5.7 or higher
 - Composer
-- Node.js & npm
+- Node.js and npm (for frontend assets)
 
----
+## Installation
 
-## 3. Installation Guide
-
-### a. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 htdocs
@@ -32,77 +30,123 @@ git clone https://github.com/yusrabudiman/website-kasir.git
 cd website-kasir
 ```
 
-### b. Install PHP Dependencies
+### 2. Install PHP dependencies (vendor folder)
+
+This project uses Composer to manage PHP dependencies. The vendor directory contains all the required PHP libraries.
 
 ```bash
+# Install Composer if you don't have it
+# Windows: https://getcomposer.org/Composer-Setup.exe
+# Linux/Mac: curl -sS https://getcomposer.org/installer | php && sudo mv composer.phar /usr/local/bin/composer
+
+# Install PHP dependencies
 composer install
 ```
 
-### c. Install JavaScript Dependencies
+This will create a `vendor` directory with all the required PHP packages, including:
+- Ramsey/UUID: For generating unique identifiers
+- Any other PHP dependencies defined in composer.json
+
+### 3. Install JavaScript dependencies (node_modules folder)
+
+If the project uses npm packages for frontend assets (like Tailwind CSS, etc.):
 
 ```bash
+# Install Node.js and npm if you don't have them
+# Visit https://nodejs.org/ to download and install
+
+# Install JS dependencies
 npm install
 ```
 
-### d. Set Up the Database
+This will create a `node_modules` directory containing all JavaScript libraries and tools used for frontend development.
 
-1. Create a new database, e.g., `pos_db`
-2. Import the database schema:
+### 4. Set up the database
+
+```bash
+# Create database tables
+mysql -u root -p pos_db < database/schema.sql
+```
+
+### 5. Configure the environment
+
+```bash
+# Copy the example environment file
+cp .env.example .env
+
+# Edit the .env file with your database credentials
+nano .env
+```
+
+### 6. Run the application
+
+```bash
+# If using PHP's built-in server for development
+php -S localhost:8000
+
+# If using Apache or Nginx, configure your virtual host to point to the project's root directory
+```
+
+## Development
+
+### Building frontend assets
+
+If you make changes to JavaScript or CSS files:
+
+```bash
+# For development
+npm run dev
+
+# For production
+npm run build
+```
+
+### Adding new dependencies
+
+```bash
+# Add PHP dependency
+composer require vendor/package
+
+# Add JavaScript dependency
+npm install package-name --save
+```
+
+## Requirements
+
+### Composer Packages
+To install required packages, run the following commands:
+
+```bash
+composer require phpoffice/phpspreadsheet
+```
+
+This package is needed for:
+- Modern Excel (XLSX) export in Audit Trail feature
+- Spreadsheet generation and manipulation
+
+## Troubleshooting
+
+### Common issues with vendor directory
+
+1. **Class not found errors**: If you encounter "Class not found" errors, try:
    ```bash
-   mysql -u root -p pos_db < database/schema.sql
+   composer dump-autoload
    ```
 
-### e. Configure the Environment
+2. **Permission issues**: Make sure the `vendor` directory has appropriate permissions:
+   ```bash
+   chmod -R 755 vendor
+   ```
 
-1. Copy the `.env.example` file to `.env`
-2. Edit the `.env` file and adjust your database credentials
+### Common issues with node_modules
 
-### f. Run the Application
+1. **Module not found errors**: If npm packages are missing:
+   ```bash
+   rm -rf node_modules
+   npm install
+   ```
 
-- For development:
-  ```bash
-  php -S localhost:8000
-  ```
-- For production: Configure your Apache/Nginx virtual host to the project root
-
----
-
-## 4. Development & Frontend Build
-
-- For development assets:
-  ```bash
-  npm run dev
-  ```
-- For production:
-  ```bash
-  npm run build
-  ```
-
----
-
-## 5. Troubleshooting
-
-- If you encounter a "Class not found" error:
-  ```bash
-  composer dump-autoload
-  ```
-- If you have permission issues:
-  ```bash
-  chmod -R 755 vendor
-  ```
-- If you have issues with node_modules:
-  ```bash
-  rm -rf node_modules
-  npm install
-  ```
-
----
-
-## 6. Final Product
-
-After installation, you will have a web-based POS application ready to use for:
-- Managing products and inventory
-- Processing sales transactions
-- Viewing and exporting sales reports
-- Managing users and access rights
-- Tracking important system activities 
+2. **Outdated packages**: Update all packages to their latest versions:
+   ```bash
+   npm update
+   ```
