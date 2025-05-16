@@ -19,6 +19,7 @@ Website Kasir is a web-based cashier system developed using PHP, designed to hel
 - MySQL 5.7 or higher
 - Composer
 - Node.js and npm (for frontend assets)
+- Xampp (o)
 
 ## Installation
 
@@ -84,7 +85,8 @@ nano .env
 # If using PHP's built-in server for development
 php -S localhost:8000
 
-# If using Apache or Nginx, configure your virtual host to point to the project's root directory
+# If using Apache, or Nginx, configure your virtual host to point to the project's root directory
+# If using Xampp Control Panel, can you click start Apache and MySQL for run frontend and server
 ```
 
 ## Development
