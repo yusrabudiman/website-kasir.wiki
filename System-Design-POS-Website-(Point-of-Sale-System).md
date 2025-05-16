@@ -20,7 +20,7 @@ The project uses the **MVC (Model-View-Controller)** architecture, which separat
   - `Core/` : Core classes such as base controller, router, etc.
   - `Config/` : Application configuration (database, environment, etc).
   - `Middleware/` : Request handling before reaching controllers (e.g., authentication).
-  - `Models/` : Design Model database Query
+  - `Models/` : Design Model Query
 - `public/` : Publicly accessible files, such as index.php (entry point), assets (images, JS, CSS), and uploads.
 - `database/` : Database schema and migration files.
 - `vendor/` : PHP dependencies installed via Composer.
