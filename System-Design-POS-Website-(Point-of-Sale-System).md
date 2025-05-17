@@ -16,7 +16,7 @@ The project uses the **MVC (Model-View-Controller)** architecture, which separat
 - `app/`
   - `Controllers/` : Controllers for each main feature (Auth, POS, Product, Report, User, etc).
   - `Models/` : Models for database interaction (e.g., Product, User, Transaction).
-  - `Views/` : View templates (HTML) for each application page.
+  - `Views/` : VIew User Interfaces (UI) for each application page.
   - `Core/` : Core classes such as base controller, router, etc.
   - `Config/` : Application configuration (database, environment, etc).
   - `Middleware/` : Request handling before reaching controllers (e.g., authentication).
@@ -83,7 +83,7 @@ Main tables typically include:
 
 ## 7. Frontend & Asset Management
 
-- Uses Node.js & npm to manage frontend assets (JS, CSS, possibly Tailwind or Bootstrap).
+- Uses Node.js & npm to manage frontend assets (JS, CSS, possibly Tailwind).
 - Build assets with `npm run build` for production.
 
 ---
