@@ -42,7 +42,7 @@ Below are some screenshots of the POS Website project interface and features:
 
 ### Settings Audit Page
 
-![image](https://github.com/user-attachments/assets/ab0dcd5b-cbd5-4da7-9c42-424ed4fbccf1)
+![image](https://github.com/user-attachments/assets/974e255a-0e24-421a-90ec-e1dab5db186b)
 
 ---
 
