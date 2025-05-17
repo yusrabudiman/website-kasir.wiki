@@ -6,43 +6,43 @@ Below are some screenshots of the POS Website project interface and features:
 
 ### Homepage / Dashboard
 
-![image](https://github.com/user-attachments/assets/cbf6b417-a74f-4636-bc39-54eee5c3818d)
+![image](https://github.com/user-attachments/assets/f676c534-7b67-4829-b770-bd9a01633d58)
 
 ---
 
 ### POS Transaction Page
 
-![image](https://github.com/user-attachments/assets/252a819b-62dc-4d3f-bd56-91fc687d6f10)
+![image](https://github.com/user-attachments/assets/5ef31d57-8d33-462c-87d8-fa68fbe97241)
 
 ---
 
 ### Product Management Page
 
-![image](https://github.com/user-attachments/assets/374a0df7-01d8-43eb-b646-bf54d06d10c1)
+![image](https://github.com/user-attachments/assets/68302c09-ed1c-40f0-8843-5ed9d96dffa8)
 
 ---
 
 ### User who signup as admin or cashier page
 
-![image](https://github.com/user-attachments/assets/607b6ca8-9a2a-4d56-8c46-5900544b9bcf)
+![image](https://github.com/user-attachments/assets/7c16e53e-6100-46f9-bb9e-ba02e2855da4)
 
 ---
 
 ### Sales Report page
 
-![image](https://github.com/user-attachments/assets/35fa79db-20b5-4273-92df-449722c85124)
+![image](https://github.com/user-attachments/assets/f3492cc5-7dfd-44a5-9a75-dc9a44385861)
 
 ---
 
 ### Audit Trail page
 
-![image](https://github.com/user-attachments/assets/72b12284-df47-4d3f-a431-35fbf728024d)
+![image](https://github.com/user-attachments/assets/838c2578-d49e-49eb-9008-6b843f5e748f)
 
 ---
 
 ### Settings Audit Page
 
-![image](https://github.com/user-attachments/assets/974e255a-0e24-421a-90ec-e1dab5db186b)
+![image](https://github.com/user-attachments/assets/271310c2-7a3c-4df8-a46c-351d4788540d)
 
 ---
 
@@ -51,13 +51,13 @@ Below are some screenshots of the POS Website project interface and features:
 
 ### Homepage / Dashboard
 
-![image](https://github.com/user-attachments/assets/55648834-6d5d-436b-af5a-abcd104bdb08)
+![image](https://github.com/user-attachments/assets/1d26fac9-3359-4f64-abd5-fab57f402fb0)
 
 ---
 
 ### POS Transaction Page
 
-![image](https://github.com/user-attachments/assets/f7771757-31b8-44fb-9feb-63bdd8e70c19)
+![image](https://github.com/user-attachments/assets/1ee97619-97e8-41fd-9aec-eaf1a8dc235f)
 
 ---
 
