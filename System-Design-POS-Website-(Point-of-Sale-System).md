@@ -6,7 +6,7 @@ This document describes the overall system design of the POS Website (Point of S
 
 The project uses the **MVC (Model-View-Controller)** architecture, which separates the application logic into three main components:
 - **Model**: Handles data logic and database interaction.
-- **View**: Contains the user interface (HTML, CSS, JS).
+- **View**: Contains the user interface (HTML, CSS, JS, Tailwind).
 - **Controller**: Processes user requests, interacts with models, and returns data to views.
 
 ---
@@ -16,7 +16,7 @@ The project uses the **MVC (Model-View-Controller)** architecture, which separat
 - `app/`
   - `Controllers/` : Controllers for each main feature (Auth, POS, Product, Report, User, etc).
   - `Models/` : Models for database interaction (e.g., Product, User, Transaction).
-  - `Views/` : VIew User Interfaces (UI) for each application page.
+  - `Views/` : View User Interfaces (UI) for each application page.
   - `Core/` : Core classes such as base controller, router, etc.
   - `Config/` : Application configuration (database, environment, etc).
   - `Middleware/` : Request handling before reaching controllers (e.g., authentication).
