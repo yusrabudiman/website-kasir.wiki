@@ -31,7 +31,7 @@ The project uses the **MVC (Model-View-Controller)** architecture, which separat
 ## 3. System Workflow
 
 ### a. User Request
-- The user accesses the application via a browser (`View/` HTTP request to `index.php` in the `home/` folder. auto redirect to `index.php` in the `dashboard/` when the user logged in the website-kasir).
+- The user accesses the application via a browser (`View/` HTTP request to `index.php` in the `home/` folder. auto redirect to `index.php` with `dashboard/` when the user has been logged in on the website-kasir).
 
 ### b. Routing
 - The request is passed to the router (usually in `app/Core/`), which determines the appropriate controller and method based on the URL.
