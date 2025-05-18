@@ -1,4 +1,4 @@
-Website Kasir is a web-based cashier system developed using PHP, designed to help small and medium-sized businesses manage transactions, track inventory, and generate sales reports efficiently role admin and cashier.
+Website Kasir is a web-based cashier system developed using PHP, designed to help small and medium-sized business manage transactions, track inventory, and generate sales reports efficiently role admin and cashier.
 
 ---
 
