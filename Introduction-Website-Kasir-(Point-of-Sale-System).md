@@ -8,6 +8,7 @@ Website Kasir is a web-based cashier system developed using PHP, designed to hel
 - **Sales Transactions (POS)**: Process sales transactions with automatic recording.
 - **User Management**: Access rights and authentication for admin, cashier, and other users.
 - **Sales Reports**: Daily, monthly reports, and data export (including to Excel).
+- **Stocks Reports**: Report knowing the items sold can be added
 - **Audit Trail**: Logging of important activities for security and tracking.
 - **System Settings**: Configure the application according to store needs.
 
