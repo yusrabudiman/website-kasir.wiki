@@ -46,9 +46,9 @@ Below are some screenshots of the POS Website project interface and features:
 
 ---
 
-### Settings Audit Page
+### Settings Page
 
-![image](https://github.com/user-attachments/assets/3df0fdb4-f4c7-4500-a643-cbfa2cdc629e)
+![image](https://github.com/user-attachments/assets/73aab167-e118-4c0e-a076-d6657da9c127)
 
 ---
 
