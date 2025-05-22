@@ -96,4 +96,4 @@ Main tables typically include:
 ---
 
 **Summary:**
-The system is modular, scalable, and easy to maintain. Each feature is separated into its own controller and model, with views for presentation. This architecture makes it easy to add new features, fix bugs, and maintain the application over time.
+This system is designed with a modular approach that supports scalability and ease of maintenance. Each feature is organized based on the role of the feature, through controllers and models, and implements view components for presenting data with a structured readable structure. This architecture simplifies the process of adding new features, fixing bugs, and maintaining the system on an ongoing basis to make it easier for you to develop the website based on the company's needs.
